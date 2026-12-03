@@ -6,6 +6,20 @@
 # SPDX-License-Identifier: GPL-2.0-or-later
 -->
 
+# NX2 runtime research fork
+
+This repository is **astraea-emu's research fork of [Lichii](https://github.com/zortos293/Lichii)**. Lichii and its upstream projects provide the emulator foundation; their copyright notices, contributions and licenses are retained.
+
+The original changes under review in [draft integration PR #9](https://github.com/astraea-emu/nx2/pull/9) concern malformed-input handling, guest lifecycle and shutdown, and Vulkan pipeline-binary cache gating. The integration advances from Lichii build 160 (`2eb5f081`) to pinned upstream `87d84d513c67275ad0d6ae50ba51cce76e7e3ded`. These changes remain under review; they are not yet merged into the default branch.
+
+**Qualification is in progress.** Successful compilation does not establish runtime reliability, commercial-game compatibility or an AMDVLK performance gain. See the [NX2 Lab status](https://github.com/astraea-emu/nx2-lab/blob/main/docs/STATUS.md) and [current runtime milestone](https://github.com/astraea-emu/nx2-lab/issues/50) for measured evidence and the remaining acceptance gates.
+
+## Upstream Lichii README
+
+The upstream text below is retained unchanged for provenance. Its branding, downloads, compatibility reports, issue destinations and donation information refer to **Lichii**, not to a separate NX2 release or donation program.
+
+---
+
 <h2 align="center">⚠️ Lichii has no official website ⚠️</h2>
 
 > [!CAUTION]
